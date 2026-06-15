@@ -2,7 +2,7 @@
 title: Combining the Two Halves into One Loop
 area: method
 status: stable
-version: 1.0
+version: 1.1
 updated: 2026-06-15
 depends_on: [method/brainstorming.md, method/librarian.md]
 summary: >
@@ -23,7 +23,8 @@ vibe → [Brainstorming] → approved design/spec → [Librarian] → agent-navi
 ```
 
 - **Brainstorming produces** one approved, committed design/spec — a single
-  document at `docs/superpowers/specs/YYYY-MM-DD-<topic>-design.md`.
+  document at the project's spec location (default
+  `specs/YYYY-MM-DD-<topic>-design.md`).
 - **The Librarian consumes** that document and lays it down as structure: split
   into bounded files, frontmatter added, indexed, deduplicated, decisions
   recorded as ADRs.
@@ -61,3 +62,5 @@ one well-bounded increment at a time, and `INDEX.md` is regenerated after each.
 ## Changelog
 
 - 2026-06-15 — Initial authoring of how the two halves combine.
+- 2026-06-15 — Generalized the design-doc path to the project's spec location
+  (default `specs/`).

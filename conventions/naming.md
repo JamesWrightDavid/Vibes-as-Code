@@ -2,7 +2,7 @@
 title: Naming Rules
 area: conventions
 status: stable
-version: 1.0
+version: 1.1
 updated: 2026-06-15
 summary: >
   File and directory naming rules for a Vibes as Code repo — kebab-case
@@ -42,9 +42,11 @@ decisions/adr-NNNN-kebab-title.md
 The one place a date prefix is used:
 
 ```
-docs/superpowers/specs/YYYY-MM-DD-<topic>-design.md
+specs/YYYY-MM-DD-<topic>-design.md
 ```
 
+- This path is the project's spec location. The default is a root-level `specs/`;
+  the host repo's `CONSTITUTION.md` or conventions may override it.
 - `YYYY-MM-DD` is the date the design was written.
 - `<topic>` is a short kebab-case slug.
 - Specs that live inside a worked example follow the same date-prefixed pattern
@@ -62,3 +64,5 @@ These names are fixed and not kebab-case, by convention:
 ## Changelog
 
 - 2026-06-15 — Initial naming rules.
+- 2026-06-15 — Generalized the design-doc path to the project's spec location
+  (default `specs/`), replacing the Superpowers-specific `docs/superpowers/specs/`.

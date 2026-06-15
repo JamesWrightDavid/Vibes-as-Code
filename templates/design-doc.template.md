@@ -2,18 +2,18 @@
 title: Template — Design Doc
 area: templates
 status: stable
-version: 1.0
+version: 1.1
 updated: 2026-06-15
 depends_on: [method/brainstorming.md, conventions/naming.md]
 summary: >
   Copy-paste starter for the design doc produced by the Brainstorming method —
-  saved to docs/superpowers/specs/YYYY-MM-DD-<topic>-design.md, section per concern.
+  saved to the project's spec location (default specs/YYYY-MM-DD-<topic>-design.md), section per concern.
 ---
 
 # Template — Design Doc
 
-Copy the block below to
-`docs/superpowers/specs/YYYY-MM-DD-<topic>-design.md` (see
+Copy the block below to the project's spec location (default
+`specs/YYYY-MM-DD-<topic>-design.md`; see
 [conventions/naming.md](../conventions/naming.md)). This is the single artifact
 [Brainstorming](../method/brainstorming.md) hands to the
 [Librarian](../method/librarian.md). Present each section to the user and get
@@ -75,3 +75,5 @@ summary: >
 ## Changelog
 
 - 2026-06-15 — Initial design-doc template.
+- 2026-06-15 — Generalized the save path to the project's spec location
+  (default `specs/`).

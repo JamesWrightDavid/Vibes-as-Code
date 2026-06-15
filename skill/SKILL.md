@@ -3,7 +3,7 @@ name: vibes-as-code
 title: Vibes as Code — Universal Skill
 area: skill
 status: stable
-version: 1.0
+version: 1.1
 updated: 2026-06-15
 depends_on: [method/overview.md, method/principles.md, method/brainstorming.md, method/librarian.md]
 summary: >
@@ -16,7 +16,9 @@ summary: >
 
 Run the Vibes as Code loop on **any** project. This skill is parameterized by the
 target project's `CONSTITUTION.md` and directory map — it is not tied to any
-product. Use it when:
+product. Treat the host repository as an arbitrary codebase: use its
+`CONSTITUTION.md` as your local runtime invariants and its directory map (and
+`INDEX.md`, if present) for navigation. Use it when:
 
 - planning or designing a feature,
 - structuring a planning/knowledge repo to be agent-navigable, or
@@ -46,8 +48,8 @@ copy is an intentional mirror; keep it in sync.
 1. **Brainstorm** the vibe into a design — one question at a time, 2–3 approaches
    with a recommendation, approval after each section. Full method:
    [method/brainstorming.md](../method/brainstorming.md).
-2. **Write a versioned design doc** to
-   `docs/superpowers/specs/YYYY-MM-DD-<topic>-design.md`, self-review, and get
+2. **Write a versioned design doc** to the project's spec location (default
+   `specs/YYYY-MM-DD-<topic>-design.md`), self-review, and get
    user review. Template:
    [templates/design-doc.template.md](../templates/design-doc.template.md).
 3. **Librarian-structure** the approved design into bounded, frontmattered,
@@ -74,3 +76,6 @@ After structuring, run the scripts in [scripts/](#) (see
 ## Changelog
 
 - 2026-06-15 — Initial universal skill.
+- 2026-06-15 — Generalized the design-doc path to the project's spec location
+  (default `specs/`); made explicit that the host repo is an arbitrary codebase
+  whose `CONSTITUTION.md` is the runtime invariants.

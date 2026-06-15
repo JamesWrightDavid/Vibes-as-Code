@@ -2,7 +2,7 @@
 title: Brainstorming — Turning Ideas into Designs
 area: method
 status: stable
-version: 1.0
+version: 1.1
 updated: 2026-06-15
 depends_on: [method/principles.md, method/overview.md]
 summary: >
@@ -43,8 +43,8 @@ Create a task for each; complete in order.
 4. **Propose 2–3 approaches** — with trade-offs and your recommendation.
 5. **Present design** — in sections scaled to their complexity; get approval
    after each section.
-6. **Write design doc** — save to
-   `docs/superpowers/specs/YYYY-MM-DD-<topic>-design.md` and commit.
+6. **Write design doc** — save to the project's spec location (default
+   `specs/YYYY-MM-DD-<topic>-design.md`) and commit.
 7. **Spec self-review** — inline check for placeholders, contradictions,
    ambiguity, scope.
 8. **User reviews written spec** — ask the user to review the spec file before
@@ -96,9 +96,9 @@ refactoring.
 
 ## After the design — documentation
 
-Write the validated spec to
-`docs/superpowers/specs/YYYY-MM-DD-<topic>-design.md` (user location preferences
-override). Commit it.
+Write the validated spec to the project's spec location (default
+`specs/YYYY-MM-DD-<topic>-design.md`; the host's `CONSTITUTION.md` or conventions
+may override). Commit it.
 
 ## Spec self-review (fresh eyes)
 
@@ -148,3 +148,5 @@ is not automatically a visual question.
 ## Changelog
 
 - 2026-06-15 — Initial authoring of the canonical Brainstorming method.
+- 2026-06-15 — Generalized the design-doc path from the Superpowers-specific
+  `docs/superpowers/specs/` to the project's spec location (default `specs/`).

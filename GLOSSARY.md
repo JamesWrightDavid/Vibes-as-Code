@@ -2,7 +2,7 @@
 title: Glossary
 area: root
 status: stable
-version: 1.0
+version: 1.1
 updated: 2026-06-15
 summary: >
   Shared vocabulary for Vibes as Code — vibe, design doc, spec, ADR, progressive
@@ -26,8 +26,9 @@ it.
   agent-navigable structure. See [method/librarian.md](method/librarian.md).
 
 - **Design doc** — the single artifact Brainstorming produces and the Librarian
-  consumes; written to `docs/superpowers/specs/YYYY-MM-DD-<topic>-design.md`.
-  Template: [templates/design-doc.template.md](templates/design-doc.template.md).
+  consumes; written to the project's spec location (default
+  `specs/YYYY-MM-DD-<topic>-design.md`). Template:
+  [templates/design-doc.template.md](templates/design-doc.template.md).
 
 - **Spec** — a *living* document describing a feature; versioned, with a
   changelog. Template: [templates/spec.template.md](templates/spec.template.md).
@@ -67,3 +68,5 @@ it.
 ## Changelog
 
 - 2026-06-15 — Initial glossary.
+- 2026-06-15 — Generalized the design-doc path to the project's spec location
+  (default `specs/`).
